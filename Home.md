@@ -8,9 +8,3 @@ The following is a description of what each folder contains:
    4. include: header files that should be included to an application
 
 Basic APIs are explained in below. Please see the full CCD_API documentation for details. [ [Click Here](http://sglab.kaist.ac.kr/OpenCCD/Doc/index.html)  ]
-
-
-OpenCCD
-
-* Create an object
-asdf
